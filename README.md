@@ -1,167 +1,189 @@
-<!--
-GitHub Profile README for Amit Talukdar
-Save this file as README.md in a public repository whose name exactly matches the GitHub username.
-Replace YOUR_GITHUB_USERNAME below to enable the optional GitHub statistics cards.
--->
-
 <div align="center">
 
-# 👋 Hi, I'm Amit Talukdar
+<!-- Replace assets/profile-banner.png and assets/profile-photo.png with your own images -->
+<img src="assets/profile-banner.png" alt="Amit Talukdar | Business Analysis, Product Leadership and Intelligent Automation" width="100%" />
 
-### Senior Manager, Business Analysis | Product & Program Management | RPA & Process Excellence
+<br/>
 
-I turn complex business challenges into scalable products, streamlined processes, and measurable outcomes.
+<img src="assets/profile-photo.png" alt="Amit Talukdar" width="150" style="border-radius:50%" />
+
+# Hi, I'm Amit Talukdar 👋
+
+### Business Analysis Leader · Product & Program Management · Intelligent Automation
+
+I lead cross-functional teams that translate complex business problems into practical products, efficient processes, and measurable outcomes.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-talukdar-he-him-prince2%C2%AE-safe%C2%AE-csm%C2%AE-0a61807/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oonly4amit@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Bangalore%2C%20India-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Email](https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oonly4amit@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2ea44f)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💼 Executive Profile
 
-- 💼 **20+ years of experience** spanning business analysis, product management, program delivery, automation, operations, analytics, and market research.
-- 🧭 Currently working as **Senior Manager, Business Analysis at Fidelity**, leading and mentoring a chapter of Business Analysts.
-- 🤖 Experienced in **Robotic Process Automation**, process mining, production health management, and enterprise-scale automation delivery.
-- 📊 Skilled in translating business needs into product roadmaps, requirements, process improvements, KPIs, and actionable insights.
-- 🤝 Comfortable working across business, engineering, UX, QA, operations, and leadership stakeholders.
-- 🌱 Co-founded **99foru.com**, an online portal created to serve the market for ethnic jewellery from North-East India and support underserved communities.
+> **20+ years of experience** across business analysis, product and program management, robotic process automation, process excellence, production health, digital analytics, operations, and transition management.
 
----
-
-## 🧩 Core Expertise
-
-| Business & Leadership | Delivery & Operations | Automation & Analytics |
-|---|---|---|
-| Business Analysis | Program & Project Management | Robotic Process Automation |
-| Product Management | Agile Delivery | Process Mining |
-| Requirements Engineering | ITSM & Production Support | Digital Analytics |
-| Stakeholder Management | Transition Management | Data Visualization |
-| Team Leadership & Mentoring | Risk & Change Management | Process Excellence |
+- 🏢 **Senior Manager, Business Analysis at Fidelity**
+- 🧭 Leading and mentoring a chapter of Business Analysts
+- 🤖 Managed production operations for **200+ automated processes**
+- 👥 Led multidisciplinary delivery teams of analysts, developers, testers, and robot administrators
+- 📈 Delivered transformation initiatives from discovery and business case through implementation and benefits realization
+- 🌏 Experienced in global stakeholder management, process governance, and enterprise delivery
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🎯 What I Do
 
-<p align="left">
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white" alt="UiPath" />
-  <img src="https://img.shields.io/badge/Automation_Anywhere-FF6D00?style=flat-square" alt="Automation Anywhere" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
-  <img src="https://img.shields.io/badge/Rally-005CA9?style=flat-square" alt="Rally" />
-  <img src="https://img.shields.io/badge/TIBCO_Spotfire-F3722C?style=flat-square" alt="TIBCO Spotfire" />
-  <img src="https://img.shields.io/badge/Blue_Prism-0B4F9C?style=flat-square" alt="Blue Prism" />
-</p>
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🔍 Business Analysis
+- Requirements discovery
+- Process modelling
+- Stakeholder workshops
+- Business cases
+- KPIs and outcome tracking
+
+</td>
+<td width="33%" valign="top">
+
+### 🚀 Product & Delivery
+- Product strategy
+- Roadmaps and releases
+- Agile delivery
+- Risk and change management
+- Cross-functional leadership
+
+</td>
+<td width="33%" valign="top">
+
+### 🤖 Automation
+- RPA programs
+- Process assessment
+- Benefits realization
+- Production governance
+- Continuous improvement
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 💡 Career Highlights
+## 🧰 Technology & Platforms
 
-- Led a **five-member Business Analyst chapter**, providing coaching, career guidance, and support for squad-level engagements.
-- Managed a **six-member Robot Administrator team** supporting **200+ automated processes**.
-- Directed automation programs involving **12 developers and four testers**, covering discovery, solution design, testing, deployment, and benefits realization.
-- Managed a **15-member operations team** and a service-line transition covering **15+ FTE and 300+ reports**, with approximately **US$3.5 million** in potential revenue over three years.
-- Delivered process improvements that generated approximately **US$10,000 in operational savings within three months**.
-- Built governance frameworks, KPIs, process documentation, user guides, and training programs to support adoption and continuous improvement.
+<div align="center">
+
+![UiPath](https://img.shields.io/badge/UiPath-FF4A00?style=for-the-badge&logo=uipath&logoColor=white)
+![Automation Anywhere](https://img.shields.io/badge/Automation_Anywhere-FF6D00?style=for-the-badge&logo=automationanywhere&logoColor=white)
+![Blue Prism](https://img.shields.io/badge/Blue_Prism-004B8D?style=for-the-badge)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![TIBCO Spotfire](https://img.shields.io/badge/TIBCO_Spotfire-EF3E42?style=for-the-badge)
+![Rally](https://img.shields.io/badge/Rally-0078D4?style=for-the-badge)
+
+</div>
 
 ---
 
-## 💼 Professional Journey
+## 📌 Selected Impact
 
-### Fidelity
-**Senior Manager, Business Analysis** · Oct 2024 – Present
+<table>
+<tr>
+<td align="center"><h3>200+</h3><sub>Automated processes governed</sub></td>
+<td align="center"><h3>20+ years</h3><sub>Cross-industry experience</sub></td>
+<td align="center"><h3>300+</h3><sub>Reports transitioned</sub></td>
+<td align="center"><h3>15+ FTE</h3><sub>Service-line transition</sub></td>
+</tr>
+</table>
 
-- Lead and mentor Business Analysts while aligning chapter priorities with squad and organizational objectives.
-- Drive requirements discovery, process improvement, stakeholder alignment, solution delivery, and KPI-based outcome measurement.
-- Partner with IT, UX, engineering, and business teams to improve workplace and associate-facing applications.
+- Led a **five-member Business Analyst chapter**, strengthening delivery alignment, coaching, and professional development.
+- Managed a **six-member Robot Administrator team** responsible for scheduling, monitoring, and operating more than 200 automated processes.
+- Directed automation delivery with **12 developers and four testers**, spanning discovery, solution design, testing, deployment, and benefits realization.
+- Managed a service transition covering **300+ reports** and approximately **US$3.5 million** in potential revenue over three years.
+- Delivered process improvements producing approximately **US$10,000 in operational savings within three months**.
 
-### XLHealth, Optum Global Solutions
-**Manager, Software Engineering** · Aug 2019 – Oct 2024
+---
 
-- Managed application product portfolios and enterprise automation initiatives.
-- Led business analysts, developers, and robot administrators across delivery and production support.
-- Oversaw release management, incident and problem management, RCAs, resource planning, budgeting, and benefits tracking.
+## 🏆 Certifications
 
-### Accenture India
-**Associate Manager, Application Development** · Sep 2016 – Jul 2019
+<div align="center">
 
-- Managed end-to-end automation programs from discovery and business case development through testing and deployment.
-- Led delivery planning, solution reviews, effort estimation, UAT, resource deployment, and client communication.
+![PRINCE2](https://img.shields.io/badge/PRINCE2-Foundation_%26_Practitioner-6A1B9A?style=for-the-badge)
+![PSPO I](https://img.shields.io/badge/Scrum.org-PSPO_I-009FDA?style=for-the-badge)
+![CSM](https://img.shields.io/badge/Scrum_Alliance-CSM-00AEEF?style=for-the-badge)
+![UiPath](https://img.shields.io/badge/UiPath-RPA_Implementation_Manager-FF4A00?style=for-the-badge)
+![UiPath BA](https://img.shields.io/badge/UiPath-RPA_Business_Analyst-FF4A00?style=for-the-badge)
+![AA](https://img.shields.io/badge/Automation_Anywhere-Business_Analyst_A2019-FF6D00?style=for-the-badge)
 
-### Infosys BPO Ltd.
-**Assistant Manager, Operations** · Oct 2011 – Aug 2016
+</div>
 
-- Managed projects, transitions, operations, analytics, and process optimization for global clients.
-- Established quality, data-governance, SLA, and reporting frameworks.
+---
 
-### Tata Consultancy Services
-**Senior Business Analyst** · Aug 2009 – Apr 2011
+## 💼 Career Snapshot
 
-- Delivered market analysis and recommendations across pricing, promotions, distribution, new-product launches, and buyer behavior.
+```text
+Fidelity                    Senior Manager, Business Analysis       2024 – Present
+Optum Global Solutions      Manager, Software Engineering           2019 – 2024
+Accenture India             Associate Manager                       2016 – 2019
+Infosys BPO                 Assistant Manager, Operations           2011 – 2016
+Tata Consultancy Services   Senior Business Analyst                 2009 – 2011
+Symphony Technology Group   Consultant, Client Solutions            2007 – 2009
+Infosys BPO                 Process Executive                       2005 – 2007
+```
 
-### Symphony Technology Group
-**Consultant, Client Solutions Group** · Apr 2007 – Aug 2009
+<details>
+<summary><b>View leadership and delivery experience</b></summary>
+<br/>
 
-- Produced category, brand, and product-launch analyses for global consumer-product portfolios.
+- **Chapter leadership:** Coaching, mentoring, capability development, priority alignment, and stakeholder partnership.
+- **Business analysis:** Requirements elicitation, process analysis, documentation, user research, solution validation, and adoption.
+- **Product management:** Portfolio management, roadmap alignment, release planning, metrics, and continuous improvement.
+- **Program delivery:** Scope, estimates, resource planning, risks, governance, testing, deployment, and benefits tracking.
+- **Production management:** Scheduling, monitoring, incident management, root-cause analysis, change management, and reporting.
 
-### Infosys BPO Ltd.
-**Process Executive** · Dec 2005 – Apr 2007
-
-- Supported international order and contract management operations.
+</details>
 
 ---
 
 ## 🎓 Education
 
-- **MBA/PGDM**, United Business Institutes, Brussels, Belgium · 2012
-- **Bachelor of Science**, Guwahati University · 2004
+- **MBA/PGDM** · United Business Institutes, Brussels
+- **Bachelor of Science** · Guwahati University
 
 ---
 
-## 🏅 Certifications
+## 📊 GitHub Dashboard
 
-- **PRINCE2® Foundation & Practitioner**, Axelos
-- **Professional Scrum Product Owner I (PSPO I)**, Scrum.org
-- **Certified ScrumMaster® (CSM®)**, Scrum Alliance
-- **RPA Implementation Manager**, UiPath
-- **RPA Business Analyst / RPA Business Analyst V2**, UiPath
-- **Business Analyst (A2019)**, Automation Anywhere
-
----
-
-## 🌐 Languages
-
-English · Hindi · Assamese · Bengali
-
----
-
-## 📈 GitHub Activity
-
-<!-- Replace YOUR_GITHUB_USERNAME in both URLs before publishing. -->
+<!-- Replace YOUR_GITHUB_USERNAME in every URL below -->
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" alt="Most-used languages" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_GITHUB_USERNAME&theme=github_dark&utcOffset=5.5" alt="Productive Time" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-compact&hide_border=true" alt="Contribution Graph" />
+
 </div>
 
 ---
+
+<div align="center">
 
 ## 🤝 Let's Connect
 
-I'm interested in conversations around **business analysis, product strategy, enterprise automation, operational excellence, and digital transformation**.
+I'm open to exchanging ideas on **business analysis, product strategy, intelligent automation, operational excellence, and digital transformation**.
 
-- 💼 [Connect on LinkedIn](https://www.linkedin.com/in/amit-talukdar-he-him-prince2%C2%AE-safe%C2%AE-csm%C2%AE-0a61807/)
-- ✉️ [Send an email](mailto:oonly4amit@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-talukdar-he-him-prince2%C2%AE-safe%C2%AE-csm%C2%AE-0a61807/)
+[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oonly4amit@gmail.com)
 
-<div align="center">
-
-### “Building clarity, creating alignment, and delivering measurable value.”
+### Turning business complexity into clear, measurable outcomes.
 
 </div>
