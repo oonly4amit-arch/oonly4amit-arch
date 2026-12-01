@@ -14,7 +14,7 @@ I turn complex business challenges into scalable products, streamlined processes
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-talukdar-he-him-prince2%C2%AE-safe%C2%AE-csm%C2%AE-0a61807/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oonly4amit@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Chennai%2C%20India-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Location](https://img.shields.io/badge/Location-Bangalore%2C%20India-1F6FEB?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
 
